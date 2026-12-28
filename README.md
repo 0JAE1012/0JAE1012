@@ -22,6 +22,8 @@ Five meters apart, the same phone had an average absolute error of nearly two me
 
 ## Selected publications
 
+### International journals
+
 **[On the Performance and Security of Bluetooth Channel Sounding](https://doi.org/10.1109/ACCESS.2026.3711332)**  
 Yeongjae Seo and Kyungho Joo  
 *IEEE Access*, vol. 14, pp. 109726–109741, 2026
@@ -30,6 +32,8 @@ Yeongjae Seo and Kyungho Joo
 Kyungho Joo, Yeongjae Seo, and Wonsuk Choi  
 *ACM Computing Surveys*
 
+### International conferences
+
 **[SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)**  
 Jiyoon Kim, Sanghyeon Lee, Dayoung Noh, Yeongjae Seo, and Kyungho Joo  
 *WACV 2027*, accepted
@@ -37,6 +41,8 @@ Jiyoon Kim, Sanghyeon Lee, Dayoung Noh, Yeongjae Seo, and Kyungho Joo
 ## Projects and disclosures
 
 I led the technical work on two automotive projects covering digital key service security and smart key benchmarking. I’m a co-inventor on three granted Korean patents, two on smart home security and one on estimating an automotive ECU’s transmit error counter (KR 10-3053832, granted November 23, 2026).
+
+[ECU error counters](https://0jae1012.github.io/#patent-ecu)　 [IoT safety tests](https://0jae1012.github.io/#patent-iot)　 [IoT packet generation](https://0jae1012.github.io/#patent-packets)
 
 - [Research projects](https://0jae1012.github.io/#projects) and [patents](https://0jae1012.github.io/#patents)
 - [Public disclosures](https://0jae1012.github.io/#disclosures) — Apache NimBLE ([CVE-2026-125428](https://www.cve.org/CVERecord?id=CVE-2026-125428)) and Osmocom libosmocore ([CVE-2026-159424](https://www.cve.org/CVERecord?id=CVE-2026-159424))
