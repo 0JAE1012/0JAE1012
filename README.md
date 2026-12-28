@@ -23,3 +23,22 @@ Yeongjae Seo and Kyungho Joo
 **[Security of Keyless Entry Systems in Modern Automobiles](https://doi.org/10.1145/3863940)**  
 Kyungho Joo, Yeongjae Seo, and Wonseok Choi  
 *ACM Computing Surveys*
+
+**[SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)**  
+Jiyoon Kim, Sanghyeon Lee, Dayoung Noh, Yeongjae Seo, and Kyungho Joo  
+*WACV 2027*, accepted
+
+## Projects and disclosures
+
+I led the technical work on two automotive projects covering digital key service security and smart key benchmarking. My earlier research on smart home devices led to two granted Korean patents.
+
+- [Research projects](https://0jae1012.github.io/#projects) and [patents](https://0jae1012.github.io/#patents)
+- [Public disclosures](https://0jae1012.github.io/#disclosures) — Apache NimBLE ([CVE-2026-125428](https://www.cve.org/CVERecord?id=CVE-2026-125428)) and Osmocom libosmocore ([CVE-2026-159424](https://www.cve.org/CVERecord?id=CVE-2026-159424))
+
+## Selected honors
+
+- **2026** — National Security Research Institute Director’s Award and Doctoral Excellence Scholarship in Science and Engineering
+- **2025** — Top Excellence Award, KAIST student competition on countering misinformation
+- **2023** — Best Poster Award, MobiSec
+
+[Full CV →](https://0jae1012.github.io/#cv)　 [Awards and scholarships →](https://0jae1012.github.io/#awards)
