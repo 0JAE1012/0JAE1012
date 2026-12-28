@@ -8,6 +8,12 @@ I study how devices decide whether something is close enough to trust. My work f
 
 ## Research notes
 
+### [When Should a Car Trust a Phone?](https://0jae1012.github.io/#keyless-entry)
+
+A shared key expires at noon. The phone is still beside the car. Should the door open? Our ACM Computing Surveys article reviews 103 publications across four layers of automotive security.
+
+[Compare ranging methods →](https://0jae1012.github.io/#keys-range)　 [Try a shared key →](https://0jae1012.github.io/#keys-share)
+
 ### [How Accurate and Secure Is Bluetooth Channel Sounding?](https://0jae1012.github.io/#channel-sounding)
 
 Five meters apart, the same phone had an average absolute error of nearly two meters in a corridor and just ten centimeters in an underground garage. We compared four devices across four locations and separately evaluated how well a simulated detector recognized misleading signals.
@@ -21,7 +27,7 @@ Yeongjae Seo and Kyungho Joo
 *IEEE Access*, vol. 14, pp. 109726–109741, 2026
 
 **[Security of Keyless Entry Systems in Modern Automobiles](https://doi.org/10.1145/3863940)**  
-Kyungho Joo, Yeongjae Seo, and Wonseok Choi  
+Kyungho Joo, Yeongjae Seo, and Wonsuk Choi  
 *ACM Computing Surveys*
 
 **[SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)**  
@@ -30,7 +36,7 @@ Jiyoon Kim, Sanghyeon Lee, Dayoung Noh, Yeongjae Seo, and Kyungho Joo
 
 ## Projects and disclosures
 
-I led the technical work on two automotive projects covering digital key service security and smart key benchmarking. My earlier research on smart home devices led to two granted Korean patents.
+I led the technical work on two automotive projects covering digital key service security and smart key benchmarking. I’m a co-inventor on three granted Korean patents, two on smart home security and one on estimating an automotive ECU’s transmit error counter (KR 10-3053832, granted November 23, 2026).
 
 - [Research projects](https://0jae1012.github.io/#projects) and [patents](https://0jae1012.github.io/#patents)
 - [Public disclosures](https://0jae1012.github.io/#disclosures) — Apache NimBLE ([CVE-2026-125428](https://www.cve.org/CVERecord?id=CVE-2026-125428)) and Osmocom libosmocore ([CVE-2026-159424](https://www.cve.org/CVERecord?id=CVE-2026-159424))
